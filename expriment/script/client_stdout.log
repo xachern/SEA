@@ -1,0 +1,9 @@
+
+Total queries: 748
+Total time: 4.44 seconds
+QPS: 168.31
+Average latency: 5573.10 μs
+Total proof size: 3729272 bytes
+Total result size: 11629 bytes
+Total size: 3740901 bytes
+Output file: ../test_hash/motivation_state_geth.txt

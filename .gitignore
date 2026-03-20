@@ -1,0 +1,12 @@
+verkle-vs-patricia
+edited-go-ethereum-1.14.0
+
+.vscode
+*.txt
+*.pdf
+*plan.md
+docs
+experiment
+
+src/*.txt
+src/*.csv
